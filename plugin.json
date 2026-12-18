@@ -1,0 +1,17 @@
+{
+  "name": "sal-win-loss-interview-analysis",
+  "displayName": "Conducting Unbiased Win-Loss Buyer Interviews to Improve Win Rates (Phỏng vấn Win-Loss khách quan giúp nâng cao tỷ lệ chốt đơn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-win-loss-interview-analysis",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Conducting Unbiased Win-Loss Buyer Interviews to Improve Win Rates | Phỏng vấn Win-Loss khách quan giúp nâng cao tỷ lệ chốt đơn - Thực hiện phỏng vấn người mua thắng-thua theo góc nhìn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-win-loss-interview-analysis (Phỏng vấn Win-Loss khách quan giúp nâng cao tỷ lệ chốt đơn) to my current task",
+    "Validate inputs and checklist for sal-win-loss-interview-analysis"
+  ]
+}
